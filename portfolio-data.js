@@ -1,0 +1,211 @@
+window.portfolioProjects = [
+  {
+    id: "resort",
+    title: "Resort",
+    category: "Hospitality",
+    location: "Rayong",
+    role: "Interior Designer",
+    status: "Design",
+    cover: "images/portfolio-pages/page-03.webp",
+    images: ["images/portfolio-pages/page-03.webp", "images/portfolio-pages/page-04.webp", "images/project1.webp"],
+    summary: "Resort interior design with warm hospitality mood, soft material balance and relaxed circulation for guest experience."
+  },
+  {
+    id: "landscape-rmutt",
+    title: "Landscape",
+    category: "Education",
+    location: "RMUTT",
+    role: "Interior / Landscape Designer",
+    status: "Design",
+    cover: "images/portfolio-pages/page-05.webp",
+    images: ["images/portfolio-pages/page-05.webp"],
+    summary: "Landscape design study for public campus use, focusing on visual calm, movement and practical outdoor gathering areas."
+  },
+  {
+    id: "vip-room",
+    title: "VIP Reception Room",
+    category: "Workplace",
+    location: "RMUTT",
+    role: "Interior Designer",
+    status: "Design",
+    cover: "images/portfolio-pages/page-06.webp",
+    images: ["images/portfolio-pages/page-06.webp"],
+    summary: "Elegant reception room with classic wall details, chandelier lighting and formal furniture planning."
+  },
+  {
+    id: "office-rmutt",
+    title: "Office",
+    category: "Workplace",
+    location: "RMUTT",
+    role: "Interior Designer",
+    status: "Design",
+    cover: "images/portfolio-pages/page-07.webp",
+    images: ["images/portfolio-pages/page-07.webp", "images/office/office1.webp"],
+    summary: "Modern office design with marble feature wall, clean ceiling detail and professional workspace planning."
+  },
+  {
+    id: "presidents-office",
+    title: "President's Office",
+    category: "Workplace",
+    location: "RMUTT",
+    role: "Interior Designer",
+    status: "Design",
+    cover: "images/portfolio-pages/page-08.webp",
+    images: ["images/portfolio-pages/page-08.webp"],
+    summary: "Executive office concept with controlled contrast, premium surfaces and a composed working atmosphere."
+  },
+  {
+    id: "gallery-art",
+    title: "Gallery & Art Classroom",
+    category: "Education",
+    location: "RMUTT",
+    role: "Interior Designer",
+    status: "Renovation Design",
+    cover: "images/portfolio-pages/page-09.webp",
+    images: ["images/portfolio-pages/page-09.webp", "images/project4.webp", "images/gallery/gallery1.webp"],
+    summary: "Gallery, art classroom and hallway design with clean exhibition layout and track lighting system."
+  },
+  {
+    id: "learning-center",
+    title: "Learning Center",
+    category: "Education",
+    location: "Concept Design",
+    role: "Interior Designer",
+    status: "Concept Design",
+    cover: "images/portfolio-pages/page-10.webp",
+    images: ["images/portfolio-pages/page-10.webp"],
+    summary: "Learning center concept that organizes study, display and informal meeting areas into a calm educational environment."
+  },
+  {
+    id: "samsung-shop",
+    title: "Samsung Shop",
+    category: "Retail",
+    location: "Concept Design",
+    role: "Interior Designer",
+    status: "Concept Design",
+    cover: "images/shop/samsung0.webp",
+    images: ["images/shop/samsung0.webp", "images/shop/samsung1.webp", "images/shop/samsung2.webp", "images/shop/samsung3.webp", "images/portfolio-pages/page-11.webp"],
+    summary: "Retail experience design with product display, lighting strategy, customer flow and brand presence."
+  },
+  {
+    id: "little-garden",
+    title: "Little Garden",
+    category: "Retail",
+    location: "Concept Design",
+    role: "Interior Designer",
+    status: "Concept Design",
+    cover: "images/portfolio-pages/page-12.webp",
+    images: ["images/portfolio-pages/page-12.webp"],
+    summary: "Small-scale shop concept with a bright garden mood and approachable customer journey."
+  },
+  {
+    id: "hotel",
+    title: "Hotel",
+    category: "Hospitality",
+    location: "Concept Design",
+    role: "Interior Designer",
+    status: "Concept Design",
+    cover: "images/hotel/Hotel0.webp",
+    images: ["images/hotel/Hotel0.webp", "images/hotel/Hotel1.webp", "images/portfolio-pages/page-13.webp"],
+    summary: "Hospitality design including guest room, restaurant, spa, lounge and fitness area."
+  },
+  {
+    id: "restaurant-japan",
+    title: "Japanese Restaurant",
+    category: "Hospitality",
+    location: "Concept Design",
+    role: "Interior Designer",
+    status: "Concept Design",
+    cover: "images/portfolio-pages/page-14.webp",
+    images: ["images/portfolio-pages/page-14.webp"],
+    summary: "Japanese restaurant concept with warm materiality, strong seating rhythm and a focused dining atmosphere."
+  },
+  {
+    id: "pop-up-shop",
+    title: "Pop-up Shop",
+    category: "Retail",
+    location: "Concept Design",
+    role: "Interior Designer",
+    status: "Concept Design",
+    cover: "images/portfolio-pages/page-15.webp",
+    images: ["images/portfolio-pages/page-15.webp"],
+    summary: "Teppanyaki and waffle shop pop-up design with compact service flow and clear storefront identity."
+  },
+  {
+    id: "office-sukhumvit31",
+    title: "Office Sukhumvit 31",
+    category: "Workplace",
+    location: "Sukhumvit 31",
+    role: "Interior Designer",
+    status: "Design",
+    cover: "images/portfolio-pages/page-16.webp",
+    images: ["images/portfolio-pages/page-16.webp", "images/portfolio-pages/page-17.webp", "images/portfolio-pages/page-18.webp", "images/portfolio-pages/page-19.webp"],
+    summary: "Shared office and private office planning for Sukhumvit 31, balancing polished reception, meeting and work zones."
+  },
+  {
+    id: "ramen-sukhumvit33",
+    title: "Ramen Shop Sukhumvit 33",
+    category: "Hospitality",
+    location: "Sukhumvit 33",
+    role: "Interior Designer",
+    status: "Design",
+    cover: "images/portfolio-pages/page-20.webp",
+    images: ["images/portfolio-pages/page-20.webp"],
+    summary: "Restaurant design for a ramen shop with compact planning, warm lighting and a clear customer path."
+  },
+  {
+    id: "condo-sukhumvit33",
+    title: "Condo Sukhumvit 33",
+    category: "Residential",
+    location: "Sukhumvit 33",
+    role: "Interior Designer",
+    status: "Design",
+    cover: "images/portfolio-pages/page-21.webp",
+    images: ["images/portfolio-pages/page-21.webp", "images/portfolio-pages/page-22.webp"],
+    summary: "Residential interior design with soft modern detailing and practical living zones for a Bangkok condo."
+  },
+  {
+    id: "condo-sukhumvit24",
+    title: "Condo Sukhumvit 24",
+    category: "Residential",
+    location: "Sukhumvit 24",
+    role: "Interior Designer",
+    status: "Design",
+    cover: "images/portfolio-pages/page-23.webp",
+    images: ["images/portfolio-pages/page-23.webp"],
+    summary: "Condo interior concept with refined storage, calm finishes and compact city-living functionality."
+  },
+  {
+    id: "aluminium-profile",
+    title: "Aluminum Profile",
+    category: "Visualization",
+    location: "Car Shop / Furniture",
+    role: "Interior Designer",
+    status: "Design & Visualization",
+    cover: "images/portfolio-pages/page-24.webp",
+    images: ["images/portfolio-pages/page-24.webp", "images/portfolio-pages/page-27.webp"],
+    summary: "Aluminum profile furniture and retail visualization with detailed product expression and material-focused renderings."
+  },
+  {
+    id: "ai-render",
+    title: "AI Render",
+    category: "Visualization",
+    location: "Raminthra",
+    role: "Interior Designer",
+    status: "AI Visualization",
+    cover: "images/portfolio-pages/page-25.webp",
+    images: ["images/portfolio-pages/page-25.webp"],
+    summary: "AI-assisted rendering study for Airbnb and interior atmosphere exploration."
+  },
+  {
+    id: "logo-design",
+    title: "Logo Design",
+    category: "Visualization",
+    location: "Concept",
+    role: "Designer",
+    status: "Graphic Design",
+    cover: "images/portfolio-pages/page-26.webp",
+    images: ["images/portfolio-pages/page-26.webp"],
+    summary: "Logo exploration and visual identity work for brand presentation."
+  }
+];
